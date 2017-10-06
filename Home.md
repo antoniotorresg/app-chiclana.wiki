@@ -1,8 +1,8 @@
 # Para integrar WordPress con Ionic
 
-`npm install wp-api-angular --save`
-`ionic g provider wpProvider`
-`ionic g page PostPage`
+npm install wp-api-angular --save
+ionic g provider wpProvider
+ionic g page PostPage
 
 Para hacer uso del paquete Wp-api-angular tenemos que configurarlo para que pueda jugar con nuestra aplicación de Ionic. Por lo tanto, tenemos que exportar una función con la URL a nuestra propia página de WordPress. También necesitamos cargar algunas dependencias más (y nuestro propio provider creado WpProvider ) y usar nuestro especial WpApiLoaderFactorypara el WpApiModule.
 
